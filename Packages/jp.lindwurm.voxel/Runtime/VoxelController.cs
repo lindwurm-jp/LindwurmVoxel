@@ -19,6 +19,7 @@ namespace Lindwurm.Voxel
 		public PartsBase[] parts = default;
 
 		private readonly List<GameObject> removedParts = new();
+		public IReadOnlyList<GameObject> RemovedParts => removedParts;
 		private ReservePartsParam[] partsParams;
 		private ReserveBlockParam[] blockParams;
 
